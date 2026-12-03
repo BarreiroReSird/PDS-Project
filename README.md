@@ -4,7 +4,7 @@
 
 O repositório original deste projeto no GitHub foi **apagado**. Este repositório foi recuperado a partir de um clone local que ainda existia no computador de um dos membros do grupo.
 
-Tivemos a sorte de esse clone ainda conter o **histórico completo de commits** (57 commits, desde o commit inicial até à versão final do projeto), pelo que todo o histórico de desenvolvimento foi reintegrado aqui — não se trata apenas de um snapshot do código final. O conteúdo corresponde ao estado final do projeto tal como estava no repositório do grupo.
+Tivemos a sorte de esse clone ainda conter o **histórico completo de commits** (57 commits, desde o commit inicial até à versão final do projeto), pelo que todo o histórico de desenvolvimento foi reintegrado aqui; não se trata apenas de um snapshot do código final. O conteúdo corresponde ao estado final do projeto tal como estava no repositório do grupo.
 
 > Se existir um fork, mirror ou outra cópia do repositório original, agradece-se que seja partilhado para cruzar eventuais diferenças.
 
@@ -12,8 +12,8 @@ Tivemos a sorte de esse clone ainda conter o **histórico completo de commits** 
 
 Projeto desenvolvido no âmbito de um módulo da universidade, em grupo de 6 elementos. É um sistema de gestão full-stack composto por:
 
-- **`API/`** — REST API em **Node.js** com **Express 5**, **Knex** e **PostgreSQL**. Inclui autenticação JWT (Passport), palavras-passe com bcrypt, controlo de acesso por perfis (admin/worker), e os módulos de utilizadores, papéis, avisos, advertências, encomendas, pedidos, faturas, despesas e relatórios (PDF via pdfkit, e-mail via nodemailer). Inclui testes com **Jest + Supertest**, incluindo testes de fluxos de negócio modelados em BPMN.
-- **`website/pds_project/`** — Frontend em **Angular 18** que consome a API (componentes de login, dashboard, avisos, encomendas, pedidos, faturas, advertências e relatórios).
+- **`API/`**: REST API em **Node.js** com **Express 5**, **Knex** e **PostgreSQL**. Inclui autenticação JWT (Passport), palavras-passe com bcrypt, controlo de acesso por perfis (admin/worker), e os módulos de utilizadores, papéis, avisos, advertências, encomendas, pedidos, faturas, despesas e relatórios (PDF via pdfkit, e-mail via nodemailer). Inclui testes com **Jest + Supertest**, incluindo testes de fluxos de negócio modelados em BPMN.
+- **`website/pds_project/`**: Frontend em **Angular 18** que consome a API (componentes de login, dashboard, avisos, encomendas, pedidos, faturas, advertências e relatórios).
 
 ## Estrutura
 
